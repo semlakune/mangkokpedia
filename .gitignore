@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Dataset & model artifacts (rebuild via scripts.dataset.build / model.trainer)
+data/raw/**
+!data/raw/.gitkeep
+data/staging/**
+data/annotations/labels.csv
+data/annotations/staging.csv
+models/**
+!models/.gitkeep
+
+# Local environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.hallmark/
+.kiro/
+
+.vscode/*
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/*.local

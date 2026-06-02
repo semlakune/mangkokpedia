@@ -1,0 +1,92 @@
+{
+  "bakso":{
+    "display_name":"Mie Ayam Bakso",
+    "region":"Nusantara",
+    "key_features":[
+      "Topping bakso sapi sebagai pendamping mie ayam",
+      "Mie kuning lentur dengan ayam cincang berbumbu kecap",
+      "Kuah kaldu hangat disajikan di mangkok terpisah",
+      "Sering dilengkapi sawi hijau dan taburan bawang goreng"
+    ],
+    "sample_photo_url":"/static/atlas/bakso.jpg"
+  },
+  "bangka":{
+    "display_name":"Mie Ayam Bangka",
+    "region":"Bangka Belitung",
+    "key_features":[
+      "Kuah kaldu kental khas Pulau Bangka",
+      "Taburan daun seledri cincang dan bawang goreng yang melimpah",
+      "Ayam dimasak dengan bumbu jamur dan kecap manis",
+      "Mie kuning tipis dengan tekstur kenyal"
+    ],
+    "sample_photo_url":"/static/atlas/bangka.jpg"
+  },
+  "ceker":{
+    "display_name":"Mie Ayam Ceker",
+    "region":"Jawa",
+    "key_features":[
+      "Topping ceker ayam empuk yang meresap bumbu kecap",
+      "Kuah kaldu gurih beraroma rempah",
+      "Mie kuning dengan ayam cincang sebagai dasar sajian",
+      "Disajikan bersama sawi hijau dan taburan bawang goreng"
+    ],
+    "sample_photo_url":"/static/atlas/ceker.jpg"
+  },
+  "jakarta_gerobak":{
+    "display_name":"Mie Ayam Gerobak Jakarta",
+    "region":"DKI Jakarta",
+    "key_features":[
+      "Dijajakan dengan gerobak keliling khas pedagang Jakarta",
+      "Kuah bening kaldu ayam yang ringan disajikan terpisah",
+      "Mie kuning kenyal dengan ayam cincang berbumbu kecap",
+      "Pelengkap sawi hijau, bawang goreng, dan sambal cabai rawit"
+    ],
+    "sample_photo_url":"/static/atlas/jakarta_gerobak.jpg"
+  },
+  "pangsit":{
+    "display_name":"Mie Ayam Pangsit",
+    "region":"Nusantara",
+    "key_features":[
+      "Disajikan dengan pangsit goreng renyah di sisi mangkok",
+      "Tersedia varian pangsit rebus berisi adonan ayam",
+      "Mie kuning dibumbui ayam cincang dan kecap manis",
+      "Kuah kaldu ayam bening sebagai pendamping"
+    ],
+    "sample_photo_url":"/static/atlas/pangsit.jpg"
+  },
+  "solo":{
+    "display_name":"Mie Ayam Solo",
+    "region":"Surakarta, Jawa Tengah",
+    "key_features":[
+      "Ayam berbumbu kecap manis khas masakan Solo",
+      "Aroma rempah ketumbar, bawang putih, dan kemiri",
+      "Mie kuning dengan minyak ayam yang harum",
+      "Kuah kaldu bening disajikan di mangkok terpisah",
+      "Sering dilengkapi sawi hijau dan taburan daun bawang"
+    ],
+    "sample_photo_url":"/static/atlas/solo.jpg"
+  },
+  "wonogiri":{
+    "display_name":"Mie Ayam Wonogiri",
+    "region":"Wonogiri, Jawa Tengah",
+    "key_features":[
+      "Mie kuning tipis dengan tekstur kenyal khas Wonogiri",
+      "Ayam kampung yang dimasak bersama bumbu rempah",
+      "Kuah kaldu bening yang ringan dan gurih",
+      "Aroma minyak ayam dan bawang putih yang menonjol"
+    ],
+    "sample_photo_url":"/static/atlas/wonogiri.jpg"
+  },
+  "yamin":{
+    "display_name":"Mie Yamin",
+    "region":"Nusantara (pengaruh Tionghoa-Indonesia)",
+    "key_features":[
+      "Mie kering tanpa kuah dengan saus kecap",
+      "Tersedia varian yamin manis dan yamin asin",
+      "Topping ayam cincang berbumbu kecap",
+      "Disajikan bersama mangkok kuah kaldu terpisah",
+      "Sering dilengkapi pangsit goreng atau bakso"
+    ],
+    "sample_photo_url":"/static/atlas/yamin.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "bakso":{
+    "description":"Mie ayam bakso adalah sajian mie ayam yang dilengkapi bakso sapi sebagai topping tambahan, sehingga satu mangkok memadukan rasa mie ayam dan bakso sekaligus.",
+    "history":"Kombinasi mie ayam dengan bakso berkembang sebagai inovasi pedagang kaki lima di Pulau Jawa yang ingin menggabungkan dua hidangan favorit dalam satu porsi, dan kini umum ditemui di seluruh Indonesia.",
+    "where_to_find":"Mie ayam bakso mudah dijumpai di warung dan gerobak mie ayam di hampir seluruh kota di Indonesia, terutama di Jawa, Sumatra, dan Sulawesi."
+  },
+  "bangka":{
+    "description":"Mie ayam bangka adalah varian mie ayam khas Bangka Belitung dengan kuah kaldu yang lebih kental dan beraroma kuat, ditaburi daun seledri serta bawang goreng yang melimpah.",
+    "history":"Hidangan ini lahir dari komunitas Tionghoa-Bangka yang membawa tradisi mie peranakan ke Pulau Bangka, lalu memadukannya dengan bumbu lokal hingga menjadi gaya khas pulau tersebut.",
+    "where_to_find":"Mie ayam bangka banyak dijajakan di Pangkalpinang dan kota-kota di Pulau Bangka, serta di restoran khas Bangka di Jakarta dan Tangerang."
+  },
+  "ceker":{
+    "description":"Mie ayam ceker adalah varian mie ayam yang dilengkapi ceker (kaki ayam) yang dimasak hingga empuk dan meresap bumbu, sehingga teksturnya kenyal dengan rasa gurih.",
+    "history":"Ceker yang dahulu dianggap sebagai bagian ayam yang kurang bernilai diolah menjadi topping favorit oleh pedagang mie di Jawa, dan kini menjadi sajian populer di banyak kota.",
+    "where_to_find":"Mie ayam ceker banyak dijumpai di warung mie ayam di Jakarta, Bandung, Yogyakarta, serta kota-kota di Jawa Tengah dan Jawa Timur."
+  },
+  "jakarta_gerobak":{
+    "description":"Mie ayam gerobak jakarta adalah gaya mie ayam jalanan yang dijajakan keliling oleh pedagang gerobak di Jakarta, dengan ayam berbumbu kecap dan kuah kaldu bening sebagai pendamping.",
+    "history":"Gaya gerobak keliling tumbuh sejak pertengahan abad ke-20 ketika perantau dari Jawa Tengah membawa tradisi mie ayam ke Jakarta, kemudian menjajakannya dari kampung ke kampung dengan gerobak kayu.",
+    "where_to_find":"Mie ayam gerobak jakarta dapat ditemui di hampir seluruh wilayah Jakarta, terutama di kawasan permukiman dan dekat sekolah pada sore hari."
+  },
+  "pangsit":{
+    "description":"Mie ayam pangsit adalah sajian mie ayam yang dilengkapi pangsit goreng atau pangsit rebus berisi adonan daging, sehingga tekstur renyah pangsit berpadu dengan mie yang kenyal.",
+    "history":"Pengaruh kuliner Tionghoa pada mie ayam Indonesia menghadirkan tradisi pangsit sebagai pendamping, yang kemudian diadopsi luas oleh pedagang lokal sebagai bagian standar sajian mie ayam.",
+    "where_to_find":"Mie ayam pangsit dijajakan di kedai dan warung mie ayam di seluruh kota besar Indonesia, terutama di Jakarta, Bandung, Surabaya, dan Medan."
+  },
+  "solo":{
+    "description":"Mie ayam solo adalah gaya mie ayam khas Surakarta dengan ayam yang dibumbui kecap manis dan rempah, menghasilkan rasa manis-gurih yang kaya.",
+    "history":"Mie ayam gaya Solo berkembang di kota Surakarta sebagai bagian dari tradisi kuliner Jawa Tengah yang menyukai rasa manis-gurih, dan banyak dibawa perantau ke kota lain di Indonesia.",
+    "where_to_find":"Mie ayam solo paling otentik ditemukan di kota Surakarta dan sekitarnya, namun juga banyak dijumpai di warung mie ayam di Yogyakarta, Semarang, dan Jakarta."
+  },
+  "wonogiri":{
+    "description":"Mie ayam wonogiri adalah varian khas Wonogiri dengan mie kuning tipis, ayam kampung berbumbu, dan kuah kaldu bening yang ringan namun gurih.",
+    "history":"Kabupaten Wonogiri di Jawa Tengah dikenal sebagai sentra perantau pedagang mie ayam, sehingga gaya Wonogiri menyebar ke berbagai kota di Indonesia melalui jaringan keluarga dan kerabat.",
+    "where_to_find":"Mie ayam wonogiri dijajakan di kabupaten Wonogiri dan sekitarnya, dan menjadi salah satu gaya mie ayam yang paling banyak ditemui di Jakarta, Bandung, dan kota besar lain di Indonesia."
+  },
+  "yamin":{
+    "description":"Mie yamin adalah varian mie ayam kering tanpa kuah, dibumbui saus kecap manis atau asin, dan dilengkapi topping ayam cincang serta semangkok kuah kaldu di sisi piring.",
+    "history":"Mie yamin merupakan adaptasi sajian mie ala Tionghoa peranakan di Indonesia, yang berkembang di kota-kota besar dengan komunitas Tionghoa dan kemudian menyebar ke berbagai daerah.",
+    "where_to_find":"Mie yamin populer di Jakarta, Bogor, Bandung, dan kota besar lainnya, terutama di kedai mie peranakan dan kantin sekolah."
+  }
+}

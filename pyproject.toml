@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mangkokpedia"
+version = "0.1.0"
+description = "ML-powered web application that classifies Indonesian mie ayam photos into one of eight regional/style variants."
+readme = "README.md"
+requires-python = ">=3.12.1"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic>=2",
+    "pillow",
+    "pillow-heif",
+    "torch",
+    "torchvision",
+    "pytorch-lightning",
+    "albumentations",
+    "opencv-python-headless",
+    "grad-cam",
+    "scikit-learn",
+    "numpy",
+    "python-multipart>=0.0.29",
+]
+
+[project.optional-dependencies]
+dev = [
+    "hypothesis",
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "ruff",
+    "mypy",
+    "matplotlib",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mangkokpedia"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
